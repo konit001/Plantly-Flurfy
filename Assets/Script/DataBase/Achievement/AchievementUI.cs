@@ -39,7 +39,7 @@ public class AchievementUI : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        if (Keyboard.current.tabKey.wasPressedThisFrame)
         {
             if (pageOpen)
             {
