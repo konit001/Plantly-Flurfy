@@ -20,13 +20,13 @@ public class UiManager : MonoBehaviour
     {
         if (AchievementUI.EscapeHandled) return;
 
-        if (Keyboard.current.escapeKey.wasPressedThisFrame && isSetting == false)
+        if (Keyboard.current.tabKey.wasPressedThisFrame && isSetting == false)
         {
             isSetting = true;
             setting.SetActive(isSetting);
             Time.timeScale = 0f;
         }
-        else if (Keyboard.current.escapeKey.wasPressedThisFrame && isSetting == true)
+        else if (Keyboard.current.tabKey.wasPressedThisFrame && isSetting == true)
         {
             isSetting = false;
             setting.SetActive(isSetting);
